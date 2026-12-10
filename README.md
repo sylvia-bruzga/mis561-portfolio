@@ -54,7 +54,7 @@ I am an MIS graduate student passionate about data analytics and cybersecurity. 
 
 ## Training and Credentials
 
-- **DataCamp Power BI courses:** Introduction to Power BI, Data Visualization, Introduction to DAX in Power BI · [Certificates](https://github.com/sylvia-bruzga/mis561-portfolio/tree/main/powerbi)
+- **DataCamp Power BI courses:** Introduction to Power BI, Data Visualization in Power BI, Introduction to DAX in Power BI · [Certificates](https://github.com/sylvia-bruzga/mis561-portfolio/tree/main/powerbi)
 - **Adobe Digital Academy, Data Storytelling:** completed Nov 2, 2026 
 - **Adobe Digital Academy, Product Pitch with Generative AI:** completed
 
