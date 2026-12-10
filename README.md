@@ -54,7 +54,7 @@ I am an MIS graduate student passionate about data analytics and cybersecurity. 
 
 ## Training and Credentials
 
-- **DataCamp Power BI courses:** [list course names] · [Certificates]([link to your Power BI/DataCamp folder])
+- **DataCamp Power BI courses:** [Introduction to Power BI, Introduction to DAX in Power BI] · [Certificates]([link to your Power BI/DataCamp folder])
 - **Adobe Digital Academy, Data Storytelling:** completed Nov 2, 2026 
 - **Adobe Digital Academy, Product Pitch with Generative AI:** completed
 
