@@ -45,7 +45,7 @@ I am an MIS graduate student passionate about data analytics and cybersecurity. 
 
 ## More Work 
 
-- **Account Profitability and Service Tiers:** dashboards supporting a recommendation to move accounts to self-serve. [Tableau](https://public.tableau.com/views/AdvancinginExcelandTableauPt_2/MoveAccountstoSelf-Serve?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **Account Profitability and Service Tiers:** dashboards supporting a recommendation to move accounts to self-serve. [Tableau](https://public.tableau.com/views/AdvancinginExcelandTableauPt_2/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **Brand Standard Application:** rebranded a public IMDb dashboard and built a genre brief for an advertising sales VP. [Tableau](https://public.tableau.com/app/profile/sylvia.bruzga1820/viz/DataPlusMovies2000-2023_17954872526910/DataMoviesIMDBDashboard)
 - **Data Storytelling work sample:** one-page Adobe Express recommendation for the Wildcat Rewards pilot. [PDF](https://github.com/sylvia-bruzga/mis561-portfolio/blob/main/adobe/bruzga-data-storytelling.pdf)
 - **Product Pitch deck:** Adobe Express pitch deck for a six-week Texas pilot engagement. [PDF](https://github.com/sylvia-bruzga/mis561-portfolio/blob/main/adobe/bruzga-product-pitch.pdf)
