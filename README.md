@@ -64,7 +64,7 @@ I am an MIS graduate student passionate about data analytics and cybersecurity. 
 
 ## How I Use AI
 
-I use AI tools like Claude to refine wording, check grammar, troubleshoot calculated fields, and test my recommendations by asking it to raise the objections a decision maker might have. I don't rely on AI for the analysis itself. [AI Framework Certificate](https://github.com/sylvia-bruzga/mis561-portfolio/tree/main/ai)
+I use AI tools like Claude to refine wording, check grammar, troubleshoot calculated fields, and test my recommendations by asking it to raise the objections a decision maker might have. I don't rely on AI for the analysis itself. [AI](https://github.com/sylvia-bruzga/mis561-portfolio/tree/main/ai)
 
 ---
 
