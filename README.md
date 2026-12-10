@@ -55,8 +55,8 @@ I am an MIS graduate student passionate about data analytics and cybersecurity. 
 ## Training and Credentials
 
 - **DataCamp Power BI courses:** Introduction to Power BI, Data Visualization in Power BI, Introduction to DAX in Power BI · [Certificates](https://github.com/sylvia-bruzga/mis561-portfolio/tree/main/powerbi)
-- **Adobe Digital Academy, Data Storytelling:** completed Nov 2, 2026 
-- **Adobe Digital Academy, Product Pitch with Generative AI:** completed
+- **Adobe Digital Academy, Data Storytelling:** completed Nov 2, 2026
+- - **Adobe Digital Academy, Product Pitch with Generative AI:** completed Nov 16, 2026
 
 [Adobe trainings and work](https://github.com/sylvia-bruzga/mis561-portfolio/tree/main/adobe)
 
@@ -107,7 +107,7 @@ Toughest objection: "Credit Risk may still move the FICO cutoff, so why commit t
 
 AI use: Claude (Anthropic), Nov 16, 2026, used to review drafts for grammar and consistency, find a strong objective, and draft this README entry. 
 
-Training completed: Oct 16, 2026
+Training completed: Nov 16, 2026
 
 **November 23, 2026 · Brand Standard Application in Tableau**
 
